@@ -52,6 +52,8 @@ Trained Afghan plate model, real checkpoint data, user accounts with roles, a Po
 
 ## Author
 **Ahmad Sirat Qadri**
+
 Jahan institute of higher education
+
 a.seratqadiri@email.com
 
