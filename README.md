@@ -49,3 +49,9 @@ Hourly estimates apply each route's historical departure-hour shares to the dail
 
 ## Future work
 Trained Afghan plate model, real checkpoint data, user accounts with roles, a PostgreSQL server, HTTPS and audit logs.
+
+## Author
+**Ahmad Sirat Qadri**
+Jahan institute of higher education
+a.seratqadiri@email.com
+
