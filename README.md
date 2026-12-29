@@ -55,5 +55,5 @@ Trained Afghan plate model, real checkpoint data, user accounts with roles, a Po
 
 Jahan institute of higher education
 
-a.seratqadiri@email.com
+ahmadsiratqadri@gmail.com
 
